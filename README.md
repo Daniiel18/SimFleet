@@ -15,7 +15,7 @@ SimFleet is closed source and runs with a licence linked to your Google account.
 ## What's new in 10.2.0
 
 - **NO-GO with queued fixes.** If the fixes for a NO-GO aircraft are already queued in TechLog, the simulator launches without the warning: TechLog applies them when the sim opens. "Fix" on an overdue check (for example "Daily check overdue") now does that check in TechLog.
-- **Fleet report.** With an active licence, SimFleet sends the licence server a summary of your SimFleet: version, finished flights, add-ons and the errors it logs (without your Windows user folder or user name). Only SimFleet's owner can read it. See [SECURITY.md](SECURITY.md#data--privacy).
+- **AMD GPU tuning** kept and recommended, with a crash guard (from 10.1.0).
 
 Earlier versions: see [all releases](https://github.com/Daniiel18/SimFleet/releases).
 
@@ -55,10 +55,9 @@ Get **`SimFleet_<version>_x64-setup.exe`** from the [latest release](https://git
 
 ### Licence and sign-in
 
-- A new account waits until its licence is activated; SimFleet shows "licence pending" until then.
+- A new account waits until the owner activates its licence; SimFleet shows "licence pending" until then.
 - Each licence works on **one PC**. It keeps working up to **7 days without internet** and asks you to sign in with Google again every **30 days**.
 - Signing out frees the PC, so the licence can be used on another one.
-- While your licence is active, SimFleet also sends a summary (version, finished flights, add-ons and errors) that only SimFleet's owner can read.
 - What the licence server keeps is described in [SECURITY.md](SECURITY.md#data--privacy).
 
 Your data stays on your PC: in a `data` folder next to SimFleet, or in `%LOCALAPPDATA%\SimFleet\data` if that folder is not writable.
