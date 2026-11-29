@@ -15,7 +15,6 @@ SimFleet is closed source and runs with a licence linked to your Google account.
 ## What's new in 10.3.0
 
 - **AMD Adrenalin with GSX open.** With GSX running, SimFleet no longer restarts Adrenalin by mistake: it checks it when the simulator closes and before launching, so MSFS keeps its graphics profile.
-- **Licence re-check and request.** SimFleet checks your licence about every minute, and if it is blocked the lock screen has a "Request a licence" button that reaches the owner.
 - **NO-GO with queued fixes** and the In-flight screen after landing were fixed.
 
 Earlier versions: see [all releases](https://github.com/Daniiel18/SimFleet/releases).
