@@ -53,15 +53,6 @@ Get **`SimFleet_<version>_x64-setup.exe`** from the [latest release](https://git
 2. Run it. The installer is not code-signed, so Windows SmartScreen may warn the first time: choose **More info → Run anyway**.
 3. Open SimFleet, sign in with your Google account, and pick your simulator on the first start.
 
-### Licence and sign-in
-
-- A new account waits until the owner activates its licence; SimFleet shows "licence pending" until then.
-- Each licence works on **one PC**. It keeps working up to **7 days without internet** and asks you to sign in with Google again every **30 days**.
-- Signing out frees the PC, so the licence can be used on another one.
-- What the licence server keeps is described in [SECURITY.md](SECURITY.md#data--privacy).
-
-Your data stays on your PC: in a `data` folder next to SimFleet, or in `%LOCALAPPDATA%\SimFleet\data` if that folder is not writable.
-
 ## Updating
 
 SimFleet checks this repository's latest release when it starts and every 15 minutes, and offers to install it. It installs an update only when the installer matches the SHA-256 checksum GitHub publishes for it. Only the release information is requested; nothing about you is sent. Automatic checks can be turned off in Settings › General (Look for app updates).
