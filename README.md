@@ -8,15 +8,14 @@
 
 SimFleet is closed source and runs with a licence linked to your Google account. This repository only holds the releases, the release notes and this page.
 
-**Current version: 10.1.0** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
+**Current version: 10.2.0** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
 
 ---
 
-## What's new in 10.1.0
+## What's new in 10.2.0
 
-- **Your GPU tuning stays.** "Save my settings" also saves AMD Adrenalin's Performance › Tuning (voltage, clocks, power limit, VRAM, fan curve, Zero RPM). If Adrenalin loses it after a crash or a driver update, SimFleet puts it back on its own, live, without closing Adrenalin.
-- **Recommended tuning for any AMD card.** On a card that is still on factory values, SimFleet offers once a cautious tuning: 50 mV less voltage, the power limit at its maximum and a fan curve that cools earlier. Nothing is applied without your OK.
-- **Safe with crashes and drivers.** A tuning that keeps getting lost is softened or removed, with a notice. Nothing is touched while the AMD driver is being installed, and every value is checked against the new driver's limits.
+- **NO-GO with queued fixes.** If the fixes for a NO-GO aircraft are already queued in TechLog, the simulator launches without the warning: TechLog applies them when the sim opens. "Fix" on an overdue check (for example "Daily check overdue") now does that check in TechLog.
+- **Fleet report.** With an active licence, SimFleet sends the licence server a summary of your SimFleet: version, finished flights, add-ons and the errors it logs (without your Windows user folder or user name). Only SimFleet's owner can read it. See [SECURITY.md](SECURITY.md#data--privacy).
 
 Earlier versions: see [all releases](https://github.com/Daniiel18/SimFleet/releases).
 
@@ -59,6 +58,7 @@ Get **`SimFleet_<version>_x64-setup.exe`** from the [latest release](https://git
 - A new account waits until its licence is activated; SimFleet shows "licence pending" until then.
 - Each licence works on **one PC**. It keeps working up to **7 days without internet** and asks you to sign in with Google again every **30 days**.
 - Signing out frees the PC, so the licence can be used on another one.
+- While your licence is active, SimFleet also sends a summary (version, finished flights, add-ons and errors) that only SimFleet's owner can read.
 - What the licence server keeps is described in [SECURITY.md](SECURITY.md#data--privacy).
 
 Your data stays on your PC: in a `data` folder next to SimFleet, or in `%LOCALAPPDATA%\SimFleet\data` if that folder is not writable.
