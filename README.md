@@ -8,14 +8,15 @@
 
 SimFleet is closed source and runs with a licence linked to your Google account. This repository only holds the releases, the release notes and this page.
 
-**Current version: 10.2.0** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
+**Current version: 10.3.0** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
 
 ---
 
-## What's new in 10.2.0
+## What's new in 10.3.0
 
-- **NO-GO with queued fixes.** If the fixes for a NO-GO aircraft are already queued in TechLog, the simulator launches without the warning: TechLog applies them when the sim opens. "Fix" on an overdue check (for example "Daily check overdue") now does that check in TechLog.
-- **AMD GPU tuning** kept and recommended, with a crash guard (from 10.1.0).
+- **AMD Adrenalin with GSX open.** With GSX running, SimFleet no longer restarts Adrenalin by mistake: it checks it when the simulator closes and before launching, so MSFS keeps its graphics profile.
+- **Licence re-check and request.** SimFleet checks your licence about every minute, and if it is blocked the lock screen has a "Request a licence" button that reaches the owner.
+- **NO-GO with queued fixes** and the In-flight screen after landing were fixed.
 
 Earlier versions: see [all releases](https://github.com/Daniiel18/SimFleet/releases).
 
