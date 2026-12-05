@@ -8,14 +8,20 @@
 
 SimFleet is closed source and runs with a licence linked to your Google account. This repository only holds the releases, the release notes and this page.
 
-**Current version: 10.3.0** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
+**Current version: 11.0.0** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
 
 ---
 
-## What's new in 10.3.0
+## What's new in 11.0.0
 
-- **AMD Adrenalin with GSX open.** With GSX running, SimFleet no longer restarts Adrenalin by mistake: it checks it when the simulator closes and before launching, so MSFS keeps its graphics profile.
-- **NO-GO with queued fixes** and the In-flight screen after landing were fixed.
+- **Friends and Crew VS.** Every pilot has a friend code. With your friends you see who is flying right now, their latest flight and your Crew VS duels, all at once on the In flight screen.
+- **Flight autosave.** SimFleet saves your flight in the air every few minutes; if the simulator closes mid-flight you can resume from the latest save.
+- **Report a problem** from the app, with a screenshot and optional logs, and follow it in «My reports», where you can talk with the developer.
+- **GSX live:** each GSX service (catering, fuel, boarding, pushback…) shows as requested, in progress or completed.
+- **AIRAC revisions:** a notice when Navigraph publishes a new revision of the cycle you have installed.
+- **Accelerated flights** are recorded normally and marked in the FlightBook.
+- **Sign out** from the app; licence changes apply at once; real flights (OpenSky) can be turned on or off.
+- Fixes: MSFS gates at airports without a GSX profile, phase names, aircraft type names, and more.
 
 Earlier versions: see [all releases](https://github.com/Daniiel18/SimFleet/releases).
 
