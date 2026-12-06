@@ -8,9 +8,15 @@
 
 SimFleet is closed source and runs with a licence linked to your Google account. This repository only holds the releases, the release notes and this page.
 
-**Current version: 11.0.1** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
+**Current version: 11.0.2** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
 
 ---
+
+## What's new in 11.0.2
+
+- **Signing out stays signed out**: SimFleet no longer returns to the home screen on its own right after you sign out.
+- **No more «state not managed … license_status»** error on start.
+- **Each account has its own photo.**
 
 ## What's new in 11.0.1
 
