@@ -8,13 +8,13 @@
 
 SimFleet is closed source and runs with a licence linked to your Google account. This repository only holds the releases, the release notes and this page.
 
-**Current version: 11.0.4** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
+**Current version: 11.0.5** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
 
 ---
 
-## What's new in 11.0.4
+## What's new in 11.0.5
 
-11.0.3 was withdrawn; everything it brought is in 11.0.4:
+11.0.3 and 11.0.4 were withdrawn; everything they brought is in 11.0.5:
 
 - **Call GSX services from SimFleet**: every GSX service is a button on the In flight screen, with its progress bar and what TechLog says is missing.
 - **The In flight card folds** to one line and no longer scrolls.
@@ -23,6 +23,7 @@ SimFleet is closed source and runs with a licence linked to your Google account.
 - **GSX card levels and fuel**: levels from SimFleet's own Tech Log too, and the fuel on board against the OFP at any time.
 - **Sturdier AMD Adrenalin check**: a check that could not run is tried again within minutes.
 - **Desktop notices open where they belong** when you click them.
+- **GSX services finish in SimFleet too**: water, lavatory and cleaning follow GSX's live state, and the Tech Log is refilled as soon as GSX finishes.
 
 ## What's new in 11.0.2
 
