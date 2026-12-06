@@ -8,9 +8,17 @@
 
 SimFleet is closed source and runs with a licence linked to your Google account. This repository only holds the releases, the release notes and this page.
 
-**Current version: 11.0.0** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
+**Current version: 11.0.1** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
 
 ---
+
+## What's new in 11.0.1
+
+- **Each account keeps its own data**: signing in with another account opens that account's own profile (flights, name, photo, friends, finances, settings) instead of the previous pilot's. Signing back in brings yours back; nothing is deleted.
+- **One Drive backup per account**, even when two accounts share a Google account.
+- **Confirmations ask again** before signing out, resetting settings or deleting backups and flights.
+- **Adding a friend** no longer crashes the interface.
+- **Donate** button in the sidebar.
 
 ## What's new in 11.0.0
 
