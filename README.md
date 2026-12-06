@@ -8,9 +8,16 @@
 
 SimFleet is closed source and runs with a licence linked to your Google account. This repository only holds the releases, the release notes and this page.
 
-**Current version: 11.0.2** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
+**Current version: 11.0.3** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
 
 ---
+
+## What's new in 11.0.3
+
+- **Call GSX services from SimFleet**: every GSX service is a button on the In flight screen, with its progress bar and what TechLog says is missing.
+- **The In flight card folds** to one line and no longer scrolls.
+- **Friends see your OFP before departure**, and a new OFP appears by itself.
+- **Best Landings** cards show the airport again; **transpacific flights** are framed the short way in the FlightBook.
 
 ## What's new in 11.0.2
 
