@@ -8,9 +8,15 @@
 
 SimFleet is closed source and runs with a licence linked to your Google account. This repository only holds the releases, the release notes and this page.
 
-**Current version: 11.0.5** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
+**Current version: 11.0.6** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
 
 ---
+
+## What's new in 11.0.6
+
+- **No more KBFI departure from the sim menu**: the MSFS 2024 menu scene is no longer taken for your flight.
+- **Fenix registrations from TechLog** when the livery gives the sim none, also for flights already saved.
+- **Squawk** read right in MSFS 2024.
 
 ## What's new in 11.0.5
 
