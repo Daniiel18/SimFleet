@@ -8,9 +8,21 @@
 
 SimFleet is closed source and runs with a licence linked to your Google account. This repository only holds the releases, the release notes and this page.
 
-**Current version: 11.0.6** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
+**Current version: 11.1.0** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
 
 ---
+
+## What's new in 11.1.0
+
+- **Weather on the In flight map**: rain radar, satellite clouds, the departure and arrival METAR, the SIGMETs in force, the OFP's wind at each fix and pilot reports of turbulence and icing. Point at any of them to read it.
+- **The GSX card follows the services** you call in GSX (SimFleet no longer calls them), each with a bar that keeps moving.
+- **Liveries by aircraft**: every installed livery with its registration and airline logo, grouped by maker and aircraft.
+- **Focus keeps sceneries and aircraft whole**: a scenery's pieces and whatever came in one download go on and off together.
+- **Addons with their own installer** are kept whole, with the author's steps and a button to run the installer.
+- **Your SimBrief OFP arrives by itself**, with the sim closed too.
+- **More airline logos**, and the folded In flight card shows the logo, registration and gate.
+- **Licence notices**: a week before your licence ends, SimFleet tells you and lets you ask for an extension.
+- **Fixes**: no landing OSD on the takeoff roll, Re-check in the bell looks again for every update, a roomier FlightBook flight editor, clickable Most flown regions, and friends' photos load only once.
 
 ## What's new in 11.0.6
 
@@ -71,6 +83,7 @@ Get **`SimFleet_<version>_x64-setup.exe`** from the [latest release](https://git
 
 **Flying**
 - **FlightBook:** every flight logged automatically through SimConnect: route, track, phases, landing rate and score.
+- **In flight:** your OFP and the live flight on a map with weather layers (rain radar, satellite clouds, METAR, SIGMETs, route winds and pilot reports) and the GSX services as they run.
 - **Best Landings:** records the touchdown and keeps the clip with its thumbnail; plays inside the app.
 - **Tech Log:** wear of each part by flight hours, cycles and how the aircraft was flown. On the **Fenix A319/A320/A321** and the **PMDG 737 and 777**, failed parts appear as real failures in the aircraft and go away when repaired.
 - **Hangar and economy:** fleet analytics, maintenance costs and an airline balance built from your flights.
