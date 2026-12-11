@@ -126,6 +126,7 @@ SimFleet checks this repository's latest release when it starts and every 15 min
 - Failures in the aircraft are only for the Fenix and the PMDG 737 and 777; other aircraft keep the Tech Log without failures, because they have no public interface for it.
 - If TechLog is installed, it manages the failures and SimFleet stays out.
 - GPU tuning is for AMD cards only. On the RX 6000 series the voltage can't be set through AMD's API, so only the power limit and the fans are tuned.
+- With the Fenix, a flight autosave brings back the position but not the cockpit: the Fenix keeps its state outside the sim and loads its ground panel state.
 - Windows only.
 
 ## Support
