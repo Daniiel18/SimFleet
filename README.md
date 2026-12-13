@@ -8,9 +8,19 @@
 
 SimFleet is closed source and runs with a licence linked to your Google account. This repository only holds the releases, the release notes and this page.
 
-**Current version: 11.1.1** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
+**Current version: 11.2.0** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
 
 ---
+
+## What's new in 11.2.0
+
+- **TechLog's official API**: with TechLog 2.3.9 or later, SimFleet pairs once (you press Allow in TechLog) and sees every aircraft as TechLog does, loaded or not. Orders for aircraft not loaded wait in TechLog's Planner and are charged when TechLog finishes them.
+- **Your airline's schedule**: Finances → airline → Schedule. Base and network, where each aircraft is, and dated weeks you can generate, copy or fill by hand; each leg is marked flown once you fly it.
+- **Used aircraft and wear per aircraft** in SimFleet's own Tech Log: aircraft can arrive with an age or with hours and cycles, and each can have its own wear rate.
+- **New Service page**: each consumable on its own card with its dispatch minimum, a level you can set by hand and a history in words of every change.
+- **Flight timeline**: bank and pitch at liftoff, touchdown and below 500 ft, and a timeline of seat belts and squawk in the FlightBook evaluation.
+- **Lights that don't deduct**: exterior lights can stop costing points; the FlightBook still notes which one was missing.
+- **Registration change mid-flight**: the flight stays on the aircraft you started with and SimFleet asks whether to move it.
 
 ## What's new in 11.1.1
 
