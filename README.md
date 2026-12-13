@@ -8,9 +8,15 @@
 
 SimFleet is closed source and runs with a licence linked to your Google account. This repository only holds the releases, the release notes and this page.
 
-**Current version: 11.1.0** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
+**Current version: 11.1.1** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
 
 ---
+
+## What's new in 11.1.1
+
+- **Updates reopen SimFleet reliably**: if Windows still held SimFleet's file when it closed to update, the old version stayed and SimFleet took a minute and a half to reopen. The installer now waits for the file, and SimFleet installs again if needed.
+- **AMD Adrenalin fix no longer interrupts flights**: Adrenalin takes any program the sim starts (GSX, Fenix's displays, ChasePlane…) for the sim. SimFleet now recognises them all, says nothing mid-flight and repairs Adrenalin only after they have all closed.
+- **The AMD Adrenalin option only on AMD cards**: hidden on PCs whose sim runs on NVIDIA or Intel Arc.
 
 ## What's new in 11.1.0
 
