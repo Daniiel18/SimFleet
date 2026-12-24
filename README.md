@@ -8,9 +8,13 @@
 
 SimFleet is closed source and runs with a licence linked to your Google account. This repository only holds the releases, the release notes and this page.
 
-**Current version: 11.3.2** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
+**Current version: 11.3.3** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
 
 ---
+
+## What's new in 11.3.3
+
+- **Fixed: the window stopped answering after closing Downloads.** On 11.3.2, leaving the «Installed» tab of Downloads, or taking an addon off that list, and then closing the panel left only the top bar usable. If it has happened to you, restart SimFleet and install this version.
 
 ## What's new in 11.3.2
 
