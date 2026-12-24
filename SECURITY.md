@@ -61,10 +61,25 @@ SimFleet is designed to run locally on your machine:
   and name, a salted identifier of your PC (not a serial number or any
   personal data) and its network name, and the app version, time and IP
   address of each activation and check. Your session is kept encrypted on your
-  PC with Windows' DPAPI. Signing out frees your PC's licence slot.
-- **Cloud sync is opt-in.** Flight-log and preference sync signs in with your
-  Google account and writes only to the app's private `appDataFolder` in your
-  Drive. Nothing is synced until you connect it.
+  PC with Windows' DPAPI, and so are the keys of Google Drive, TechLog,
+  Skybound and OpenSky. Signing out frees your PC's licence slot.
+- **Cloud sync.** The same Google sign-in lets SimFleet keep your flight log
+  and preferences in sync between your PCs. It writes only to the app's
+  private `appDataFolder` in your Drive and cannot see any other file. You
+  can disconnect it in Settings.
+- **You choose what else is sent.** Your live flight, the screens you open,
+  your finished flights, your installed add-ons and SimFleet's errors go to
+  the same server; Settings › General › Privacy shows each of them and turns
+  it off. See [PRIVACY.md](PRIVACY.md) for everything SimFleet stores and
+  sends.
+- **Problem reports are sent only when you send them.** "Report a problem"
+  lets you read everything before it goes. The title, what you write, the app
+  version, simulator and Windows version become a public GitHub issue. The
+  logs, what you were doing (screen, recent screens, current or last flight,
+  recent errors) and any images are stored privately on the licence server
+  for the developer only, and you can leave out any of the three. Your
+  Windows user name and folders, e-mail addresses, keys and tokens are
+  removed first.
 - **Verified updates.** The app installs an update only when the installer's
   SHA-256 matches the checksum GitHub publishes for it.
 - **Third-party access.** Downloads and addon metadata are fetched from
