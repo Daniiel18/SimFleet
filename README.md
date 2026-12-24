@@ -8,9 +8,37 @@
 
 SimFleet is closed source and runs with a licence linked to your Google account. This repository only holds the releases, the release notes and this page.
 
-**Current version: 11.2.0** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
+**Current version: 11.3.2** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
 
 ---
+
+## What's new in 11.3.2
+
+- **Go back to an addon's previous version**: when an addon is updated, the version you had is kept for a few days and one click brings it back. What an archive brings is installed whole or not at all.
+- **Installs without surprises**: before installing you see what is replaced, which programs it brings and how much room it takes. What MSFS has open waits and installs by itself when the simulator closes.
+- **Google Drive sync, safer and lighter**: it works again after 11.3.1, flights come down with their whole track, each setting keeps its newest version, and you can recover flights, aircraft and preferences from an earlier copy.
+- **You decide what is sent**: Settings › General › Privacy has a switch for each thing SimFleet sends to its server, and shows you the data. See [PRIVACY.md](PRIVACY.md).
+- **Complete addon sets**: they also keep each scenery's performance options and the sequence you launch with, and can be exported and imported.
+- **A library of your GSX profiles**, by airport, with author, version and duplicates.
+- **Flight debrief**: each flight's touchdown, approach, fuel and times next to your earlier ones with that aircraft and on that route.
+- **SimFleet status**: Settings › Help shows how your PC, the catalogues and the background tasks are doing, and saves a diagnosis to a file.
+- **Faster and easier to move around**: SimFleet opens without waiting for the internet, Back and Forward bring each screen back as you left it, Ctrl+K also does things, and everything works from the keyboard.
+- **TechLog up to 2.4.9**, with «Keep the cockpit as I left it» on the Cockpit page.
+
+The first start updates the database and keeps a copy of the one you had: see [Going back to an earlier version](#going-back-to-an-earlier-version).
+
+## What's new in 11.3.0
+
+- **Launch sequences in your account**: they come back with the next sync after formatting the PC or signing in on another one.
+- **TechLog 2.4's new aircraft**: the Microsoft / iniBuilds A320 V2, A321 and A330 and the iniBuilds Global Jet, with a mark on the Lite aircraft.
+- **Deleting a flight clears TechLog too**: the flight and the faults it left on the aircraft go, at no cost in Finances.
+- **«When the aircraft is loaded»** waits for the cockpit in MSFS 2024, not for its menu.
+
+## What's new in 11.2.1
+
+- **Any installed program in a launch sequence**, with a search over everything installed on the PC.
+- **Apps opened by a sequence close with the sim**, also the ones that restart themselves or that a launcher starts.
+- **The right simulator from the first start** when only one is installed.
 
 ## What's new in 11.2.0
 
@@ -93,12 +121,12 @@ Get **`SimFleet_<version>_x64-setup.exe`** from the [latest release](https://git
 ## Features
 
 **Community folder**
-- Enable or disable add-ons in place (nothing is moved), save sets of add-ons and switch between them.
-- Installs local archives (ZIP, 7z, RAR) by drag and drop into the right simulator's Community folder.
+- Enable or disable add-ons in place (nothing is moved), save sets of add-ons with their performance options and switch between them.
+- Installs local archives (ZIP, 7z, RAR) by drag and drop into the right simulator's Community folder, says what changes first and can go back to the version before.
 - Add-on updates, documentation, scenery conflicts, MSFS 2024 `Content.xml` manager and cache optimizer.
 
 **Flying**
-- **FlightBook:** every flight logged automatically through SimConnect: route, track, phases, landing rate and score.
+- **FlightBook:** every flight logged automatically through SimConnect: route, track, phases, landing rate and score, with a debrief against your earlier flights.
 - **In flight:** your OFP and the live flight on a map with weather layers (rain radar, satellite clouds, METAR, SIGMETs, route winds and pilot reports) and the GSX services as they run.
 - **Best Landings:** records the touchdown and keeps the clip with its thumbnail; plays inside the app.
 - **Tech Log:** wear of each part by flight hours, cycles and how the aircraft was flown. On the **Fenix A319/A320/A321** and the **PMDG 737 and 777**, failed parts appear as real failures in the aircraft and go away when repaired.
@@ -125,17 +153,22 @@ Get **`SimFleet_<version>_x64-setup.exe`** from the [latest release](https://git
 
 SimFleet checks this repository's latest release when it starts and every 15 minutes, and offers to install it. It installs an update only when the installer matches the SHA-256 checksum GitHub publishes for it. Only the release information is requested; nothing about you is sent. Automatic checks can be turned off in Settings › General (Look for app updates).
 
+### Going back to an earlier version
+
+Some versions change how SimFleet keeps its data (11.3.2 does), and earlier ones cannot open it afterwards. SimFleet keeps a copy from just before that change, `msfs-addons.db.bak`, in its data folder. To go back: close SimFleet, install the earlier version from [all releases](https://github.com/Daniiel18/SimFleet/releases) and put that copy in the place of `msfs-addons.db`. What you did after updating is not in it.
+
 ## Settings worth knowing
 
-- **Failures in the aircraft** (Settings › Flight & sim › Maintenance): on by default. PMDG failures need PMDG's licence accepted once inside SimFleet.
-- **AMD Adrenalin** (Settings › Flight & sim): Windows asks once for permission, because AMD only lets its service be closed with administrator rights. "Save my settings" keeps both your MSFS graphics settings and your GPU tuning; a change you make in Adrenalin on purpose is never undone, save it again to keep it.
+- **Failures in the aircraft** (Settings › Maintenance): on by default. PMDG failures need PMDG's licence accepted once inside SimFleet.
+- **AMD Adrenalin** (Settings › PC performance): Windows asks once for permission, because AMD only lets its service be closed with administrator rights. "Save my settings" keeps both your MSFS graphics settings and your GPU tuning; a change you make in Adrenalin on purpose is never undone, save it again to keep it.
+- **Privacy** (Settings › General › Privacy): what SimFleet sends to its server, part by part, each with its switch.
 - **Desktop notices** (Settings › General): small notices over the sim when a download finishes or something fails while SimFleet is in the background; they can be turned off.
 
 ## Troubleshooting
 
-- **No flight is being logged:** start MSFS first, then check the connection badge at the top of SimFleet.
+- **No flight is being logged:** start MSFS first, then check that SimFleet detects it, at the bottom of the side menu.
 - **PMDG failures do not appear:** the right CDU must have power; SimFleet waits while you are typing in it.
-- **Anything else:** open Settings › Folders & backup › Folders › Logs and attach the latest `simfleet.<date>.log` to your issue.
+- **Anything else:** use **Report a problem** in SimFleet, or attach to your issue the diagnosis that Settings › Help › SimFleet status saves (without e-mails or keys).
 
 ## Known limitations
 
