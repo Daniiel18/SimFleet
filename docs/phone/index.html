@@ -1,0 +1,318 @@
+<!doctype html>
+<!--
+  The page SimFleet's QR code opens on a phone (Settings, Flights,
+  «Notices on your phone»; the link is made in `src-tauri/src/phone.rs`). It is published by hand
+  in the public repository, `docs/phone/`, through GitHub Pages.
+
+  A phone's camera opens web addresses and little else, and ntfy's own links
+  (`ntfy://`) only exist on Android. The name of the channel comes after the
+  «#», which a browser keeps to itself, and the policy below keeps the page from
+  sending anything anywhere.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex" />
+    <title>SimFleet</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 512 512%22 fill=%22none%22%3E%3Crect width=%22512%22 height=%22512%22 rx=%22112%22 fill=%22%230B1A1C%22/%3E%3Cpath d=%22M150 372 C150 300 360 312 360 238 C360 170 160 196 160 134%22 stroke=%22%2335CDB2%22 stroke-width=%2230%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%22150%22 cy=%22380%22 r=%2226%22 fill=%22%2335CDB2%22/%3E%3Cg transform=%22translate(176 118) rotate(-62) scale(5.6)%22%3E%3Cpath d=%22M12 0C12-1.5 10-2 8-2L2-2-4-11H-7L-3-2H-9L-12-6H-14L-12.5 0-14 6H-12L-9 2H-3L-7 11H-4L2 2H8C10 2 12 1.5 12 0Z%22 fill=%22%23FFFFFF%22/%3E%3C/g%3E%3C/svg%3E" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #1c1c1e;
+        --card: #2c2c2e;
+        --line: rgb(255 255 255 / 10%);
+        --text: #ededf0;
+        --muted: #a1a1a6;
+        --accent: #35cdb2;
+        --on-accent: #0c3330;
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          color-scheme: light;
+          --bg: #f3f6fa;
+          --card: #fff;
+          --line: #d5dde8;
+          --text: #0f172a;
+          --muted: #5b6b82;
+          --accent: #0f7a69;
+          --on-accent: #fff;
+        }
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      body {
+        background: var(--bg);
+        color: var(--text);
+        font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        -webkit-text-size-adjust: 100%;
+        padding: max(24px, env(safe-area-inset-top)) 20px max(32px, env(safe-area-inset-bottom));
+      }
+      .page {
+        max-width: 440px;
+        margin: 0 auto;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 600;
+      }
+      header svg {
+        width: 32px;
+        height: 32px;
+      }
+      h1 {
+        margin-top: 28px;
+        font-size: 26px;
+        line-height: 1.2;
+        letter-spacing: -0.01em;
+        text-wrap: balance;
+      }
+      h2 {
+        font-size: 17px;
+        line-height: 1.35;
+      }
+      p {
+        color: var(--muted);
+        text-wrap: pretty;
+      }
+      h1 + p {
+        margin-top: 8px;
+      }
+      ol {
+        list-style: none;
+        padding: 0;
+        margin: 24px 0;
+        counter-reset: step;
+        display: grid;
+        gap: 12px;
+      }
+      li {
+        counter-increment: step;
+        display: grid;
+        grid-template-columns: 28px minmax(0, 1fr);
+        gap: 12px;
+        padding: 16px;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: var(--card);
+      }
+      li::before {
+        content: counter(step);
+        display: grid;
+        place-items: center;
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        background: var(--bg);
+        font-size: 14px;
+        font-weight: 600;
+      }
+      li p {
+        margin-top: 2px;
+        font-size: 15px;
+      }
+      .button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        width: 100%;
+        margin-top: 12px;
+        padding: 10px 16px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: transparent;
+        color: var(--text);
+        font: inherit;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+      }
+      .button.main {
+        border-color: transparent;
+        background: var(--accent);
+        color: var(--on-accent);
+      }
+      .button:active {
+        opacity: 0.8;
+      }
+      :focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+      }
+      .name {
+        display: block;
+        margin-top: 12px;
+        padding: 12px;
+        border-radius: 12px;
+        background: var(--bg);
+        font: 600 16px/1.4 ui-monospace, "SF Mono", Menlo, Consolas, "Roboto Mono", monospace;
+        text-align: center;
+        overflow-wrap: anywhere;
+        -webkit-user-select: all;
+        user-select: all;
+      }
+      details {
+        margin-top: 14px;
+        padding-top: 12px;
+        border-top: 1px solid var(--line);
+      }
+      summary {
+        min-height: 28px;
+        color: var(--accent);
+        font-size: 15px;
+        cursor: pointer;
+      }
+      .small {
+        font-size: 13px;
+      }
+      .others {
+        display: flex;
+        gap: 12px;
+      }
+      p + .small {
+        margin-top: 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none"><rect width="512" height="512" rx="112" fill="#0B1A1C"/><path d="M150 372 C150 300 360 312 360 238 C360 170 160 196 160 134" stroke="#35CDB2" stroke-width="30" stroke-linecap="round"/><circle cx="150" cy="380" r="26" fill="#35CDB2"/><g transform="translate(176 118) rotate(-62) scale(5.6)"><path d="M12 0C12-1.5 10-2 8-2L2-2-4-11H-7L-3-2H-9L-12-6H-14L-12.5 0-14 6H-12L-9 2H-3L-7 11H-4L2 2H8C10 2 12 1.5 12 0Z" fill="#FFFFFF"/></g></svg>
+        SimFleet
+      </header>
+      <main></main>
+      <noscript>
+        <p>In ntfy, tap + and type the name SimFleet shows under the code. · En ntfy, toca + y escribe el nombre que muestra SimFleet junto al código.</p>
+      </noscript>
+    </div>
+    <script>
+      const PLAY_STORE = "https://play.google.com/store/apps/details?id=io.heckel.ntfy";
+      const APP_STORE = "https://apps.apple.com/app/ntfy/id1625396347";
+
+      const TEXTS = {
+        es: {
+          title: "Conecta este móvil con SimFleet",
+          intro: "Te avisará en los vuelos largos: cuando se acerca el descenso, o si MSFS se cierra.",
+          install: "Instala ntfy",
+          installHow: "Es la app que recibe los avisos, gratis y sin cuenta. Ábrela una vez y permite las notificaciones.",
+          connect: "Conéctala a SimFleet",
+          connectHow: "Se abre ntfy con el canal de SimFleet ya añadido.",
+          connectNow: "Conectar",
+          byHand: "¿No se abre ntfy?",
+          byHandHow: "Ábrela tú, toca + abajo a la derecha, pega este nombre y toca «Suscribir»:",
+          name: "Copia el nombre de tu canal",
+          copy: "Copiar",
+          copied: "Copiado",
+          paste: "Pégalo en ntfy",
+          pasteHow: "Abre ntfy, toca + arriba a la derecha, pega el nombre y toca «Subscribe».",
+          test: "Compruébalo",
+          testHow: "En el PC, pulsa «Enviar una prueba» en SimFleet. El aviso llega en unos segundos.",
+          secret: "El nombre del canal es como una contraseña: quien lo tenga puede leer tus avisos. Esta página no lo guarda ni lo envía a ningún sitio.",
+          scan: "Escanea el código con el móvil",
+          scanHow: "Está en SimFleet, en Ajustes › Vuelos › Avisos en el móvil. La cámara del móvil lo abre.",
+          steps: "O mira los pasos para:",
+        },
+        en: {
+          title: "Connect this phone to SimFleet",
+          intro: "It will alert you on long flights: when the descent is near, or if MSFS closes.",
+          install: "Install ntfy",
+          installHow: "It is the app that receives the notices, free and without an account. Open it once and allow notifications.",
+          connect: "Connect it to SimFleet",
+          connectHow: "ntfy opens with SimFleet's channel already added.",
+          connectNow: "Connect",
+          byHand: "ntfy does not open?",
+          byHandHow: "Open it yourself, tap + at the bottom right, paste this name and tap “Subscribe”:",
+          name: "Copy the name of your channel",
+          copy: "Copy",
+          copied: "Copied",
+          paste: "Paste it in ntfy",
+          pasteHow: "Open ntfy, tap + at the top right, paste the name and tap “Subscribe”.",
+          test: "Try it",
+          testHow: "On the PC, press “Send a test” in SimFleet. The notice arrives in a few seconds.",
+          secret: "The name of the channel works as a password: whoever has it can read your notices. This page does not keep it or send it anywhere.",
+          scan: "Scan the code with your phone",
+          scanHow: "It is in SimFleet, in Settings › Flights › Notices on your phone. The phone's camera opens it.",
+          steps: "Or see the steps for:",
+        },
+      };
+
+      const spanish = /^es\b/i.test(navigator.language || "");
+      const t = TEXTS[spanish ? "es" : "en"];
+      // Only SimFleet's own channels: nobody else's link may connect a phone from here.
+      const topic = (/^#(simfleet(?:-[a-z2-9]{4}){3})$/.exec(location.hash) || [])[1];
+      const agent = navigator.userAgent;
+      const device =
+        (/^\?(android|iphone)$/.exec(location.search) || [])[1] ||
+        (/android/i.test(agent) ? "android" : null) ||
+        // (An iPad says it is a Mac.)
+        (/iphone|ipad|ipod/i.test(agent) || (/macintosh/i.test(agent) && navigator.maxTouchPoints > 1) ? "iphone" : null);
+
+      const make = (tag, props, ...children) => {
+        const element = Object.assign(document.createElement(tag), props);
+        element.append(...children);
+        return element;
+      };
+      const text = (tag, textContent, className = "") => make(tag, { textContent, className });
+      const link = (label, href, className = "button") => make("a", { textContent: label, href, className });
+      const step = (title, how, ...rest) => make("li", {}, make("div", {}, text("h2", title), ...(how ? [text("p", how)] : []), ...rest));
+
+      const nameToCopy = (className) => {
+        const name = text("code", topic, "name");
+        const button = make("button", { type: "button", textContent: t.copy, className });
+        button.setAttribute("aria-live", "polite");
+        button.onclick = async () => {
+          try {
+            await navigator.clipboard.writeText(topic);
+            button.textContent = t.copied;
+            setTimeout(() => (button.textContent = t.copy), 2000);
+          } catch {
+            getSelection().selectAllChildren(name);
+          }
+        };
+        return [name, button];
+      };
+
+      const android = () => [
+        step(t.install, t.installHow, link("Google Play", PLAY_STORE)),
+        step(
+          t.connect,
+          t.connectHow,
+          // Chrome's way of opening an app; without it installed, its page in the shop.
+          link(
+            t.connectNow,
+            `intent://ntfy.sh/${topic}?display=SimFleet#Intent;scheme=ntfy;package=io.heckel.ntfy;S.browser_fallback_url=${encodeURIComponent(PLAY_STORE)};end`,
+            "button main",
+          ),
+          make("details", {}, text("summary", t.byHand), text("p", t.byHandHow), ...nameToCopy("button")),
+        ),
+        step(t.test, t.testHow),
+      ];
+      const iphone = () => [
+        step(t.install, t.installHow, link("App Store", APP_STORE)),
+        step(t.name, null, ...nameToCopy("button main")),
+        step(t.paste, t.pasteHow),
+        step(t.test, t.testHow),
+      ];
+
+      document.documentElement.lang = spanish ? "es" : "en";
+      const main = document.querySelector("main");
+      if (topic && device) {
+        document.title = t.title;
+        main.replaceChildren(text("h1", t.title), text("p", t.intro), make("ol", {}, ...(device === "android" ? android() : iphone())), text("p", t.secret, "small"));
+      } else {
+        document.title = t.scan;
+        const steps = topic ? [text("p", t.steps, "small"), make("div", { className: "others" }, link("Android", `?android#${topic}`), link("iPhone", `?iphone#${topic}`))] : [];
+        main.replaceChildren(text("h1", t.scan), text("p", t.scanHow), ...steps);
+      }
+      // Another code scanned with the page open.
+      addEventListener("hashchange", () => location.reload());
+    </script>
+  </body>
+</html>
