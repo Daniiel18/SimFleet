@@ -8,9 +8,21 @@
 
 SimFleet is closed source and runs with a licence linked to your Google account. This repository only holds the releases, the release notes and this page.
 
-**Current version: 11.3.3** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
+**Current version: 11.4.0** · [release notes](https://github.com/Daniiel18/SimFleet/releases/latest)
 
 ---
+
+## What's new in 11.4.0
+
+- **Where you touch down**: the evaluation draws the runway with the point where the wheels touched and grades it, inside the touchdown zone and close to the centreline. With any aircraft, from your next landing.
+- **Notices on your phone**: on long flights, when the descent is near, and if MSFS closes or stops answering. They go through [ntfy](https://ntfy.sh), a free app that needs no account, and are off until you turn them on in Settings › Flights. See [PRIVACY.md](PRIVACY.md).
+- **Why MSFS closed**: which file failed, whose it is and what changed since your last flight without failures.
+- **Screenshots with each flight**: from the folder you choose, on the point of its map where the aircraft was. They stay on your PC.
+- **A bin for the flights you delete**: for 30 days they can come back whole.
+- **Your gate without GSX too**: from the simulator's own stands, add-on scenery included.
+- **Fixed**: a flight you leave right after landing, without shutting down the engines, is saved complete; landings flown after a replay count; the evaluation sees the parking brake of the Fenix and the FlyByWire; and a flight no longer takes the SimBrief plan of another aircraft.
+
+The first start updates the database and keeps a copy of the one you had: see [Going back to an earlier version](#going-back-to-an-earlier-version).
 
 ## What's new in 11.3.3
 
@@ -130,7 +142,7 @@ Get **`SimFleet_<version>_x64-setup.exe`** from the [latest release](https://git
 - Add-on updates, documentation, scenery conflicts, MSFS 2024 `Content.xml` manager and cache optimizer.
 
 **Flying**
-- **FlightBook:** every flight logged automatically through SimConnect: route, track, phases, landing rate and score, with a debrief against your earlier flights.
+- **FlightBook:** every flight logged automatically through SimConnect: route, track, phases, landing rate, where it touched down and score, with your screenshots and a debrief against your earlier flights.
 - **In flight:** your OFP and the live flight on a map with weather layers (rain radar, satellite clouds, METAR, SIGMETs, route winds and pilot reports) and the GSX services as they run.
 - **Best Landings:** records the touchdown and keeps the clip with its thumbnail; plays inside the app.
 - **Tech Log:** wear of each part by flight hours, cycles and how the aircraft was flown. On the **Fenix A319/A320/A321** and the **PMDG 737 and 777**, failed parts appear as real failures in the aircraft and go away when repaired.
@@ -159,7 +171,7 @@ SimFleet checks this repository's latest release when it starts and every 15 min
 
 ### Going back to an earlier version
 
-Some versions change how SimFleet keeps its data (11.3.2 does), and earlier ones cannot open it afterwards. SimFleet keeps a copy from just before that change, `msfs-addons.db.bak`, in its data folder. To go back: close SimFleet, install the earlier version from [all releases](https://github.com/Daniiel18/SimFleet/releases) and put that copy in the place of `msfs-addons.db`. What you did after updating is not in it.
+Some versions change how SimFleet keeps its data (11.3.2 and 11.4.0 do), and earlier ones cannot open it afterwards. SimFleet keeps a copy from just before that change, `msfs-addons.db.bak`, in its data folder. To go back: close SimFleet, install the earlier version from [all releases](https://github.com/Daniiel18/SimFleet/releases) and put that copy in the place of `msfs-addons.db`. What you did after updating is not in it.
 
 ## Settings worth knowing
 
