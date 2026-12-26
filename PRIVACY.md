@@ -1,6 +1,6 @@
 # SimFleet Privacy Policy
 
-*Last updated: 24 December 2026* · [Versión en español](#política-de-privacidad-de-simfleet)
+*Last updated: 26 December 2026* · [Versión en español](#política-de-privacidad-de-simfleet)
 
 SimFleet is a Windows desktop companion for Microsoft Flight Simulator 2020
 and 2024, developed independently by Daniel Espinal. This policy explains
@@ -8,8 +8,8 @@ what SimFleet stores, what it sends and why.
 
 ## Stored on your PC
 
-SimFleet works locally. Your logbook, flight tracks, landing videos,
-maintenance, economy, settings and catalogue cache live in SimFleet's data
+SimFleet works locally. Your logbook, flight tracks, landing videos, copies of
+your screenshots, maintenance, economy, settings and catalogue cache live in SimFleet's data
 folder on your PC (a `data` folder next to the program, or
 `%LOCALAPPDATA%\SimFleet\data`). Your sign-in session and the keys of the
 services you connect (Google Drive, TechLog, Skybound, OpenSky) are kept
@@ -56,8 +56,8 @@ each part and shows the data it sends:
   server keeps the last 1,000.
 - **Finished flights:** your totals and, for each flight, the route,
   aircraft, registration, airline and flight number, times, distance,
-  highest altitude, landing rate, score, passengers, fuel and a simplified
-  track of at most 120 points.
+  highest altitude, landing rate, where you touched down on the runway, score,
+  passengers, fuel and a simplified track of at most 120 points.
 - **Installed add-ons:** the name, title, author, version and type of each
   package, and whether it is active.
 - **SimFleet's errors:** the short error messages the app records, so
@@ -116,6 +116,11 @@ and your flights are not sent to them, except as said here:
   FSDreamTeam (the latest GSX) and the websites of PMDG, Fenix, iniBuilds,
   TFDi Design and Headwind (the pictures of their aircraft).
 - **GitHub:** whether there is a new version of SimFleet.
+- **ntfy (ntfy.sh), only if you turn on the notices on your phone:** the minutes
+  left and the destination airport, or that MSFS closed and what failed, in a
+  channel with a random name. Never your name, your e-mail or the registration.
+  It keeps them for some hours to deliver them. The code you scan opens a page
+  hosted on GitHub, which does not get the name of the channel.
 - **Discord:** your flight status goes to the Discord app on your own PC,
   which shows it on your profile. You can turn it off in Settings.
 
@@ -135,7 +140,7 @@ Changes to this policy are published in this file.
 
 # Política de privacidad de SimFleet
 
-*Última actualización: 24 de diciembre de 2026*
+*Última actualización: 26 de diciembre de 2026*
 
 SimFleet es un acompañante de escritorio para Microsoft Flight Simulator
 2020 y 2024, desarrollado de forma independiente por Daniel Espinal. Esta
@@ -143,8 +148,8 @@ política explica qué guarda SimFleet, qué envía y para qué.
 
 ## Lo que se guarda en tu PC
 
-SimFleet funciona en local. Tu bitácora, trazas, vídeos de aterrizaje,
-mantenimiento, economía, ajustes y caché del catálogo están en la carpeta de
+SimFleet funciona en local. Tu bitácora, trazas, vídeos de aterrizaje, copias de
+tus capturas, mantenimiento, economía, ajustes y caché del catálogo están en la carpeta de
 datos de SimFleet en tu PC (una carpeta `data` junto al programa, o
 `%LOCALAPPDATA%\SimFleet\data`). Tu sesión y las claves de los servicios que
 conectas (Google Drive, TechLog, Skybound, OpenSky) se guardan cifradas con
@@ -193,8 +198,8 @@ para cada parte y muestra los datos que envía:
   servidor guarda las últimas 1.000.
 - **Vuelos terminados:** tus totales y, de cada vuelo, la ruta, el avión, la
   matrícula, la aerolínea y el número de vuelo, horas, distancia, altitud
-  máxima, tasa de aterrizaje, puntuación, pasajeros, combustible y una traza
-  simplificada de 120 puntos como mucho.
+  máxima, tasa de aterrizaje, dónde tocaste la pista, puntuación, pasajeros,
+  combustible y una traza simplificada de 120 puntos como mucho.
 - **Addons instalados:** nombre, título, autor, versión y tipo de cada
   paquete, y si está activo.
 - **Errores de SimFleet:** los mensajes de error breves que registra la app,
@@ -256,6 +261,11 @@ vuelos, salvo lo que se dice aquí:
   FSDreamTeam (el último GSX) y las webs de PMDG, Fenix, iniBuilds, TFDi
   Design y Headwind (las fotos de sus aviones).
 - **GitHub:** si hay una versión nueva de SimFleet.
+- **ntfy (ntfy.sh), solo si activas los avisos en el móvil:** los minutos que
+  faltan y el aeropuerto de destino, o que MSFS se cerró y qué falló, en un
+  canal con un nombre al azar. Nunca tu nombre, tu correo ni la matrícula. Los
+  guarda unas horas para poder entregarlos. El código que escaneas abre una
+  página alojada en GitHub, que no recibe el nombre del canal.
 - **Discord:** el estado de tu vuelo va a la app de Discord de tu propio PC,
   que lo muestra en tu perfil. Puedes apagarlo en Ajustes.
 
